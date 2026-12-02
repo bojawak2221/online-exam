@@ -1,0 +1,12 @@
+<?php
+require_once "config.php";
+
+header('Content-Type: application/json');
+
+echo json_encode([
+    "status" => "online",
+    "message" => "Edgetchora Online Exam System is Online",
+    "time" => date("Y-m-d H:i:s")
+]);
+
+?>
